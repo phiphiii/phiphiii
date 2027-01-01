@@ -11,4 +11,4 @@ Automation and robotics student at Gdańsk University of Technology, one exam aw
 Looking for a junior job in embedded or automation, Gdańsk area. filip.j.pietrzak@gmail.com
 
 <a href="https://github.com/stats-organization/github-stats-extended"><img height="150" src="https://github-stats-extended.vercel.app/api?username=phiphiii&show_icons=true&hide_rank=true&theme=dark_github" alt="GitHub stats" /></a>
-<a href="https://github.com/stats-organization/github-stats-extended"><img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=phiphiii&layout=compact&langs_count=6&theme=dark_github" alt="Top languages" /></a>
+<a href="https://github.com/stats-organization/github-stats-extended"><img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=phiphiii&layout=compact&langs_count=6&theme=dark_github&hide=jupyter%20notebook,html" alt="Top languages" /></a>
